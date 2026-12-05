@@ -1,10 +1,10 @@
 from pathlib import Path
 
 here = Path(__file__).resolve().parent
-datadir = here.parent
+datadir = here
 
 frequencies = {}
-with open(datadir / 'example-input.txt') as fp:
+with open(datadir / 'real-input.txt') as fp:
     for line in fp:
         id = int(line.rstrip())
         frequencies[id] = (frequencies.get(id) or 0) + 1
